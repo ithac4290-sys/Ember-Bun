@@ -1,0 +1,6 @@
+{
+  "name": "Ember & Bun",
+  "description": "A dark, cinematic scroll story for Ember & Bun, a smash-burger kitchen where every layer drops, builds, pours, and lands on the house menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
